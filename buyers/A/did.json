@@ -1,0 +1,19 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/multikey/v1"
+  ],
+  "id": "did:web:luckyeah119.github.io:buyers:A",
+  "controller": "did:web:luckyeah119.github.io:buyers:A",
+  "verificationMethod": [
+    {
+      "id": "did:web:luckyeah119.github.io:buyers:A#key-1",
+      "type": "Multikey",
+      "controller": "did:web:luckyeah119.github.io:buyers:A",
+      "publicKeyMultibase": "z6MkwSFyhLQueKoxSfYieUpcfvs3oP7vmkP9j3erT3cr2skg"
+    }
+  ],
+  "authentication": [
+    "did:web:luckyeah119.github.io:buyers:A#key-1"
+  ]
+}
